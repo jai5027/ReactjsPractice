@@ -1,0 +1,18 @@
+[{
+    "Question": "Why she left me ?",
+    "options": ["i am red flag", "i am green flag", "she is done", "family presure"],
+    "Answer": "family presure"
+},
+{
+    "Question": "How you feel ?",
+    "options": ["Good", "Hornny", "Sad", "Lazy"],
+    "Answer": "Hornny"
+},
+{
+    "Question": "Why you laugh ?",
+    "options": ["i am see a meme", "i am understand a meme", "it my choice", "no reason"],
+    "Answer": "i am understand a meme"
+}
+
+]
+
